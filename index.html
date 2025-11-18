@@ -1,1138 +1,1022 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Banana Melt - Keripik Pisang Lumer Premium</title>
-    <style>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Banana Melt - Keripik Pisang Lumer Premium</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <style>
         * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
         }
-
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #DFCFB6;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #DFCFB6;
         }
-
         /* Header & Navigation */
         header {
-            background: linear-gradient(135deg, #6B4423 0%, #8B5A3C 100%);
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        background: linear-gradient(135deg, #6B4423 0%, #8B5A3C 100%);
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
-
         nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 2rem;
         }
-
         .logo {
-            font-size: 1.8rem;
-            font-weight: bold;
-            color: #FFD700;
-            text-decoration: none;
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #FFD700;
+        text-decoration: none;
         }
-
         .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
+        display: flex;
+        list-style: none;
+        gap: 2rem;
         }
-
         .nav-links a {
-            color: #FFF;
-            text-decoration: none;
-            transition: color 0.3s;
-            font-size: 0.95rem;
+        color: #FFF;
+        text-decoration: none;
+        transition: color 0.3s;
+        font-size: 0.95rem;
         }
-
         .nav-links a:hover {
-            color: #FFD700;
+        color: #FFD700;
         }
-
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1668762924684-a9753a0a887c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
-            width: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
+        background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1668762924684-a9753a0a887c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
         }
-
         .hero-content h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
         }
-
         .hero-content p {
-            font-size: 1.3rem;
-            margin-bottom: 2rem;
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        font-size: 1.3rem;
+        margin-bottom: 2rem;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
         }
-
         .btn {
-            display: inline-block;
-            background: #F1C40F;
-            color: #333;
-            padding: 1rem 2.5rem;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: bold;
-            transition: all 0.3s;
-            border: none;
-            cursor: pointer;
-            font-size: 1rem;
+        display: inline-block;
+        background: #F1C40F;
+        color: #333;
+        padding: 1rem 2.5rem;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: bold;
+        transition: all 0.3s;
+        border: none;
+        cursor: pointer;
+        font-size: 1rem;
         }
-
         .btn:hover {
-            background: #D4AC0D;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        background: #D4AC0D;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
         }
-
         /* Section Styles */
         section {
-            padding: 4rem 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
+        padding: 4rem 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
         }
-
         .section-alt {
-            background: #F5E6D3;
+        background: #F5E6D3;
         }
-
         h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            color: #6B4423;
-            position: relative;
-            padding-bottom: 1rem;
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #6B4423;
+        position: relative;
+        padding-bottom: 1rem;
         }
-
         h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background: #F1C40F;
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: #F1C40F;
         }
-
         /* About Section */
         .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            align-items: center;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+        margin-top: 3rem;
         }
-
         .about-image {
-            text-align: center;
+        text-align: center;
         }
-
         .about-text h3 {
-            color: #6B4423;
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
+        color: #6B4423;
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
         }
-
         .about-text p {
-            margin-bottom: 1rem;
-            line-height: 1.8;
+        margin-bottom: 1rem;
+        line-height: 1.8;
         }
-
         /* Product Variants */
         .variants-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
         }
-
         .variant-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-            border: 2px solid #E8DACC;
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+        border: 2px solid #E8DACC;
         }
-
         .variant-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
         }
-
         .variant-card h3 {
-            color: #6B4423;
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
+        color: #6B4423;
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
         }
-
         .variant-card p {
-            margin-bottom: 1rem;
+        margin-bottom: 1rem;
         }
-
         .variant-card .ukuran {
-            font-weight: bold;
-            color: #6B4423;
+        font-weight: bold;
+        color: #6B4423;
         }
-
         /* Advantages */
         .advantages-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
         }
-
         .advantage-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
-
         .advantage-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
+        font-size: 3rem;
+        margin-bottom: 1rem;
         }
-
         .advantage-card h3 {
-            color: #6B4423;
-            margin-bottom: 1rem;
+        color: #6B4423;
+        margin-bottom: 1rem;
         }
-
         /* Testimonials */
         .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
         }
-
         .testimonial-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            position: relative;
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        position: relative;
         }
-
         .testimonial-card::before {
-            content: '"';
-            font-size: 4rem;
-            color: #F1C40F;
-            position: absolute;
-            top: 10px;
-            left: 20px;
-            opacity: 0.3;
+        content: '"';
+        font-size: 4rem;
+        color: #F1C40F;
+        position: absolute;
+        top: 10px;
+        left: 20px;
+        opacity: 0.3;
         }
-
         .testimonial-card h4 {
-            color: #6B4423;
-            margin-bottom: 0.5rem;
-            font-size: 1.2rem;
+        color: #6B4423;
+        margin-bottom: 0.5rem;
+        font-size: 1.2rem;
         }
-
         .testimonial-card .customer-name {
-            color: #999;
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
+        color: #999;
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
         }
-
         .testimonial-card .bukti {
-            font-weight: bold;
-            color: #6B4423;
-            margin-top: 1rem;
+        font-weight: bold;
+        color: #6B4423;
+        margin-top: 1rem;
         }
-
         /* FAQ */
         .faq-container {
-            max-width: 800px;
-            margin: 3rem auto 0;
+        max-width: 800px;
+        margin: 3rem auto 0;
         }
-
         .faq-item {
-            background: #6B4423;
-            color: white;
-            margin-bottom: 1rem;
-            border-radius: 10px;
-            overflow: hidden;
+        background: #6B4423;
+        color: white;
+        margin-bottom: 1rem;
+        border-radius: 10px;
+        overflow: hidden;
         }
-
         .faq-question {
-            padding: 1.5rem;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-weight: 500;
+        padding: 1.5rem;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 500;
         }
-
         .faq-question:hover {
-            background: #5A3819;
+        background: #5A3819;
         }
-
         .faq-answer {
-            padding: 0 1.5rem;
-            max-height: 0;
-            overflow: hidden;
-            transition: all 0.3s;
+        padding: 0 1.5rem;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.3s;
         }
-
         .faq-item.active .faq-answer {
-            padding: 1.5rem;
-            max-height: 200px;
+        padding: 1.5rem;
+        max-height: 200px;
         }
-
         /* Blog */
         .blog-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
         }
-
         .blog-card {
-            background: white;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
         }
-
         .blog-card:hover {
-            transform: translateY(-5px);
+        transform: translateY(-5px);
         }
-
         .blog-image {
-            height: 200px;
-            background: #F4D03F;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
+        height: 200px;
+        background: #F4D03F;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
         }
-
         .blog-content {
-            padding: 1.5rem;
+        padding: 1.5rem;
         }
-
         .blog-content h3 {
-            color: #6B4423;
-            margin-bottom: 1rem;
+        color: #6B4423;
+        margin-bottom: 1rem;
         }
-
         .blog-content a {
-            color: #6B4423;
-            text-decoration: none;
-            font-weight: bold;
+        color: #6B4423;
+        text-decoration: none;
+        font-weight: bold;
         }
-
         /* Order Steps */
         .order-steps {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
         }
-
         .step-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            border: 2px solid #E8DACC;
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        border: 2px solid #E8DACC;
         }
-
         .step-number {
-            width: 50px;
-            height: 50px;
-            background: #F1C40F;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1rem;
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #333;
+        width: 50px;
+        height: 50px;
+        background: #F1C40F;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #333;
         }
-
         .step-card h3 {
-            color: #6B4423;
-            margin-bottom: 1rem;
+        color: #6B4423;
+        margin-bottom: 1rem;
         }
-
         .payment-methods {
-            text-align: center;
-            margin-top: 2rem;
+        text-align: center;
+        margin-top: 2rem;
         }
-
         .payment-methods p {
-            margin-bottom: 1rem;
-            font-size: 1.1rem;
-            color: #6B4423;
-            font-weight: bold;
+        margin-bottom: 1rem;
+        font-size: 1.1rem;
+        color: #6B4423;
+        font-weight: bold;
         }
-
         /* Contact */
         .contact-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            margin-top: 3rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        margin-top: 3rem;
         }
-
         .contact-info {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
-
         .contact-item {
-            margin-bottom: 2rem;
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
+        margin-bottom: 2rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
         }
-
         .contact-icon {
-            font-size: 1.5rem;
-            color: #F1C40F;
+        font-size: 1.5rem;
+        color: #F1C40F;
         }
-
         .contact-item h3 {
-            color: #6B4423;
-            margin-bottom: 0.5rem;
+        color: #6B4423;
+        margin-bottom: 0.5rem;
         }
-
         .social-icons {
-            display: flex;
-            gap: 1rem;
-            margin-top: 1rem;
+        display: flex;
+        gap: 1rem;
+        margin-top: 1rem;
         }
-
         .social-icon {
-            width: 40px;
-            height: 40px;
-            background: #F1C40F;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            color: #333;
-            transition: transform 0.3s;
+        width: 40px;
+        height: 40px;
+        background: #F1C40F;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: #333;
+        transition: transform 0.3s;
         }
-
         .social-icon:hover {
-            transform: scale(1.1);
+        transform: scale(1.1);
         }
-
         .contact-form {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
-
         .form-group {
-            margin-bottom: 1.5rem;
+        margin-bottom: 1.5rem;
         }
-
         .form-group input,
         .form-group textarea {
-            width: 100%;
-            padding: 1rem;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 1rem;
+        width: 100%;
+        padding: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 1rem;
         }
-
         .form-group textarea {
-            min-height: 120px;
-            resize: vertical;
+        min-height: 120px;
+        resize: vertical;
         }
-
         /* Footer */
         footer {
-            background: #6B4423;
-            color: white;
-            padding: 3rem 2rem 1rem;
+        background: #6B4423;
+        color: white;
+        padding: 3rem 2rem 1rem;
         }
-
         .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-bottom: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-bottom: 2rem;
         }
-
         .footer-section h3 {
-            color: #F1C40F;
-            margin-bottom: 1rem;
+        color: #F1C40F;
+        margin-bottom: 1rem;
         }
-
         .footer-section ul {
-            list-style: none;
+        list-style: none;
         }
-
         .footer-section ul li {
-            margin-bottom: 0.5rem;
+        margin-bottom: 0.5rem;
         }
-
         .footer-section a {
-            color: white;
-            text-decoration: none;
+        color: white;
+        text-decoration: none;
         }
-
         .footer-section a:hover {
-            color: #F1C40F;
+        color: #F1C40F;
         }
-
         .footer-bottom {
-            text-align: center;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255,255,255,0.1);
         }
-
         .newsletter input {
-            width: 100%;
-            padding: 0.8rem;
-            border: none;
-            border-radius: 5px;
-            margin-bottom: 0.5rem;
+        width: 100%;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 5px;
+        margin-bottom: 0.5rem;
         }
-
         .newsletter button {
-            width: 100%;
+        width: 100%;
         }
-
         /* Mobile Menu */
         .mobile-menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            color: white;
-            font-size: 1.5rem;
-            cursor: pointer;
+        display: none;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.5rem;
+        cursor: pointer;
         }
-
         @media (max-width: 968px) {
-            .mobile-menu-toggle {
-                display: block;
-            }
-
-            .nav-links {
-                position: fixed;
-                top: 0;
-                right: -100%;
-                height: 100vh;
-                width: 70%;
-                max-width: 300px;
-                background: #6B4423;
-                flex-direction: column;
-                padding: 5rem 2rem 2rem;
-                gap: 1.5rem;
-                transition: right 0.3s ease;
-                box-shadow: -5px 0 15px rgba(0,0,0,0.3);
-                z-index: 1001;
-            }
-
-            .nav-links.active {
-                right: 0;
-            }
-
-            .nav-close {
-                position: absolute;
-                top: 1.5rem;
-                right: 1.5rem;
-                background: none;
-                border: none;
-                color: white;
-                font-size: 2rem;
-                cursor: pointer;
-            }
-
-            nav {
-                padding: 0 1rem;
-            }
-
-            .logo {
-                font-size: 1.5rem;
-            }
+        .mobile-menu-toggle {
+        display: block;
         }
-
+        .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 70%;
+        max-width: 300px;
+        background: #6B4423;
+        flex-direction: column;
+        padding: 5rem 2rem 2rem;
+        gap: 1.5rem;
+        transition: right 0.3s ease;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+        z-index: 1001;
+        }
+        .nav-links.active {
+        right: 0;
+        }
+        .nav-close {
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 2rem;
+        cursor: pointer;
+        }
+        nav {
+        padding: 0 1rem;
+        }
+        .logo {
+        font-size: 1.5rem;
+        }
+        }
         @media (max-width: 768px) {
-            section {
-                padding: 3rem 1.5rem;
-            }
-
-            .hero {
-                height: 400px;
-                padding: 0 1rem;
-            }
-
-            .hero-content h1 {
-                font-size: 2.2rem;
-            }
-
-            .hero-content p {
-                font-size: 1.1rem;
-            }
-
-            h2 {
-                font-size: 2rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .about-image svg {
-                width: 200px;
-                height: 200px;
-            }
-
-            .variants-grid,
-            .advantages-grid,
-            .testimonials-grid,
-            .blog-grid {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-            }
-
-            .order-steps {
-                grid-template-columns: 1fr;
-            }
-
-            .contact-container {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .btn {
-                padding: 0.9rem 2rem;
-                font-size: 0.95rem;
-            }
+        section {
+        padding: 3rem 1.5rem;
         }
-
+        .hero {
+        height: 400px;
+        padding: 0 1rem;
+        }
+        .hero-content h1 {
+        font-size: 2.2rem;
+        }
+        .hero-content p {
+        font-size: 1.1rem;
+        }
+        h2 {
+        font-size: 2rem;
+        }
+        .about-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        }
+        .about-image svg {
+        width: 200px;
+        height: 200px;
+        }
+        .variants-grid,
+        .advantages-grid,
+        .testimonials-grid,
+        .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        }
+        .order-steps {
+        grid-template-columns: 1fr;
+        }
+        .contact-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        }
+        .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        }
+        .btn {
+        padding: 0.9rem 2rem;
+        font-size: 0.95rem;
+        }
+        }
         @media (max-width: 480px) {
-            .hero {
-                height: 350px;
-            }
-
-            .hero-content h1 {
-                font-size: 1.8rem;
-            }
-
-            .hero-content p {
-                font-size: 1rem;
-            }
-
-            h2 {
-                font-size: 1.7rem;
-            }
-
-            .variant-card,
-            .advantage-card,
-            .testimonial-card,
-            .blog-card,
-            .step-card {
-                padding: 1.5rem;
-            }
-
-            .logo {
-                font-size: 1.3rem;
-            }
-
-            .payment-methods p {
-                font-size: 1rem;
-            }
+        .hero {
+        height: 350px;
         }
-
+        .hero-content h1 {
+        font-size: 1.8rem;
+        }
+        .hero-content p {
+        font-size: 1rem;
+        }
+        h2 {
+        font-size: 1.7rem;
+        }
+        .variant-card,
+        .advantage-card,
+        .testimonial-card,
+        .blog-card,
+        .step-card {
+        padding: 1.5rem;
+        }
+        .logo {
+        font-size: 1.3rem;
+        }
+        .payment-methods p {
+        font-size: 1rem;
+        }
+        }
         .blog-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
         }
-
         @media (min-width: 966px) {
-            #navClose {
-                display: none;
-            }
+        #navClose {
+        display: none;
         }
-    </style>
-</head>
-<body>
-    <!-- Header -->
-    <header>
-        <nav>
-            <a href="#" class="logo">Banana Melt</a>
-            <button class="mobile-menu-toggle" id="menuToggle">☰</button>
-            <ul class="nav-links" id="navLinks">
-                <button class="nav-close" id="navClose">×</button>
-                <li><a href="#beranda">Beranda</a></li>
-                <li><a href="#tentang">Tentang Produk</a></li>
-                <li><a href="#varian">Varian Rasa</a></li>
-                <li><a href="#keunggulan">Keunggulan</a></li>
-                <li><a href="#testimoni">Testimoni</a></li>
-                <li><a href="#cara-order">Cara Order</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#blog">Blog</a></li>
-                <li><a href="#kontak">Kontak</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <div id="beranda" class="hero">
-        <div class="hero-content">
-            <h1>Banana Melt</h1>
-            <p>Keripik Pisang Lumer dengan Glaze Coklat Leleh yang Meleleh di Mulut</p>
-            <a href="#cara-order" class="btn">Pesan Sekarang</a>
-        </div>
-    </div>
-
-    <!-- About Section -->
-    <section id="tentang">
-        <h2>Tentang Produk Kami</h2>
-        <div class="about-content">
-            <div class="about-image">
-                <img src="banana_melt.png" alt="gambar" width="350px">
-            </div>
-            <div class="about-text">
-                <h3>Bahan Berkualitas Premium</h3>
-                <p>Kami menggunakan pisang Raja Nangka asli Lumajang yang terkenal dengan aroma harum dan rasa manis alaminya. Setiap pisang dipilih dengan teliti untuk memastikan kualitas terbaik.</p>
-                
-                <h3>Proses Pengirisan Tipis</h3>
-                <p>Pisang diiris tipis secara manual untuk mempertahankan tekstur renyah yang sempurna. Ketipisan yang konsisten memastikan setiap keripik matang merata dan memiliki kerenyahan optimal.</p>
-                
-                <h3>Teknik Glazing Khusus</h3>
-                <p>Glaze coklat kami dibuat dengan teknik khusus yang memastikan coklat tetap meleleh di mulut namun tidak mudah lumer di suhu ruang. Proses ini menjaga kualitas coklat dan tekstur keripik.</p>
-                
-                <h3>Kenapa Teksturnya Lumer?</h3>
-                <p>Kombinasi antara suhu pengolahan yang tepat dan formulasi glaze yang eksklusif menciptakan sensasi lumer yang unik. Coklat meleleh sempurna di mulut namun tetap stabil pada kemasan.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Product Variants -->
-    <section id="varian" class="section-alt">
-        <h2>Varian Rasa</h2>
-        <div class="variants-grid">
-            <div class="blog-card">
-                <div class="blog-image">
-                    <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
-                </div>
-                <div class="blog-content">
-                    <h3>Coklat Leleh</h3>
-                    <p>Varian klasik dengan glaze coklat susu yang kaya rasa. Cocok untuk pecinta coklat sejati dengan cita rasa yang lembut dan manis.</p>
-                    <a href="#">Ukuran: 100g, 250g, 500g</a>
-                </div>
-            </div>
-            <div class="blog-card">
-                <div class="blog-image">
-                    <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
-                </div>
-                <div class="blog-content">
-                    <h3>Matcha</h3>
-                    <p>Untuk yang menyukai rasa teh hijau yang khas dengan sedikit pahit dan aroma yang menyegarkan. Sensasi unik dalam setiap gigitan.</p>
-                    <a href="#">Ukuran: 100g, 250g, 500g</a>
-                </div>
-            </div>
-            <div class="blog-card">
-                <div class="blog-image">
-                    <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
-                </div>
-                <div class="blog-content">
-                    <h3>Tiramisu</h3>
-                    <p>Kombinasi sempurna antara rasa kopi, coklat, dan keju dalam satu kemasan. Rasakan sensasi tiramisu dalam bentuk keripik.</p>
-                    <a href="#">Ukuran: 250g, 500g</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Advantages -->
-    <section id="keunggulan">
-        <h2>Keunggulan Produk</h2>
-        <div class="advantages-grid">
-            <div class="advantage-card">
-                <div class="advantage-icon">🌿</div>
-                <h3>Tanpa Minyak Berlebih</h3>
-                <p>Proses penggorengan dengan teknik khusus memastikan keripik tidak berminyak dan lebih sehat untuk dikonsumsi.</p>
-            </div>
-            <div class="advantage-card">
-                <div class="advantage-icon">🍫</div>
-                <h3>Glaze Stabil</h3>
-                <p>Glaze coklat kami tidak mudah meleleh pada suhu ruang, menjaga penampilan dan kualitas produk tetap optimal.</p>
-            </div>
-            <div class="advantage-card">
-                <div class="advantage-icon">🍌</div>
-                <h3>Pisang Lokal Premium</h3>
-                <p>Menggunakan pisang Raja Nangka asli Lumajang yang terkenal dengan kualitas dan rasa terbaik.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section id="testimoni" class="section-alt">
-        <h2>Testimoni Pelanggan</h2>
-        <div class="testimonials-grid">
-            <div class="testimonial-card">
-                <h4>Sarah M.</h4>
-                <p class="customer-name">Pelanggan 1</p>
-                <p>"Rasanya luar biasa! Tekstur keripik yang renyah dipadukan dengan coklat yang lumer di mulut bikin nagih. Sudah pesan 3 kali dalam sebulan!"</p>
-                <p class="bukti">Bukti: Repeat Order 5x</p>
-            </div>
-            <div class="testimonial-card">
-                <h4>Budi K.</h4>
-                <p class="customer-name">Pelanggan 2</p>
-                <p>"Awalnya coba-coba pesan, ternyata enak banget. Sekarang jadi cemilan favorit keluarga. Anak-anak suka sekali dengan varian coklat lelehnya."</p>
-                <p class="bukti">Bukti: Repeat Order 3x</p>
-            </div>
-            <div class="testimonial-card">
-                <h4>Dewi L.</h4>
-                <p class="customer-name">Pelanggan 3</p>
-                <p>"Pengiriman cepat, packaging rapi, dan yang penting rasanya konsisten enak. Sudahrekomendasikan ke teman-teman kantor dan mereka semua suka!"</p>
-                <p class="bukti">Bukti: Repeat Order 7x</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq">
-        <h2>Pertanyaan Umum</h2>
-        <div class="faq-container">
-            <div class="faq-item">
-                <div class="faq-question">
-                    Berapa lama masa simpan keripik pisang lumer?
-                    <span>+</span>
-                </div>
-                <div class="faq-answer">
-                    <p>Masa simpan keripik pisang lumer kami adalah 2-3 minggu dalam kemasan tertutup. Pastikan disimpan di tempat sejuk dan kering untuk menjaga kerenyahan optimal.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">
-                    Bagaimana cara penyimpanan yang tepat?
-                    <span>+</span>
-                </div>
-                <div class="faq-answer">
-                    <p>Simpan di wadah tertutup rapat di tempat sejuk dan kering. Hindari paparan sinar matahari langsung. Setelah dibuka, konsumsi dalam 3-5 hari untuk hasil terbaik.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">
-                    Apakah bisa dikirim ke luar kota?
-                    <span>+</span>
-                </div>
-                <div class="faq-answer">
-                    <p>Ya, kami melayani pengiriman ke seluruh Indonesia. Produk akan dikemas dengan sangat hati-hati untuk memastikan tetap renyah dan tidak pecah saat sampai.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question">
-                    Apakah produk ini mengandung pengawet?
-                    <span>+</span>
-                </div>
-                <div class="faq-answer">
-                    <p>Tidak, produk kami tidak menggunakan bahan pengawet. Kami menggunakan proses pengolahan khusus dan kemasan yang tepat untuk menjaga kesegaran produk secara alami.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Blog -->
-    <section id="blog" class="section-alt">
-        <h2>Blog & Tips</h2>
-        <div class="blog-grid">
-            <div class="blog-card">
-                <div class="blog-image">
-                    <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
-                </div>
-                <div class="blog-content">
-                    <h3>5 Tips Memilih Keripik Pisang Berkualitas</h3>
-                    <p>Pelajari cara memilih keripik pisang yang renyah, tidak berminyak, dan memiliki cita rasa terbaik.</p>
-                    <a href="#">Baca Selengkapnya →</a>
-                </div>
-            </div>
-            <div class="blog-card">
-                <div class="blog-image">
-                    <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
-                </div>
-                <div class="blog-content">
-                    <h3>Cerita Panen Pisang Raja Nangka Lumajang</h3>
-                    <p>Ikuti perjalanan pisang Raja Nangka dari kebun di Lumajang hingga menjadi keripik lezat.</p>
-                    <a href="#">Baca Selengkapnya →</a>
-                </div>
-            </div>
-            <div class="blog-card">
-                <div class="blog-image">
-                    <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
-                </div>
-                <div class="blog-content">
-                    <h3>Rahasia di Balik Proses Glazing yang Sempurna</h3>
-                    <p>Temukan teknik khusus yang membuat glaze coklat kami meleleh di mulut namun stabil di kemasan.</p>
-                    <a href="#">Baca Selengkapnya →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How to Order -->
-    <section id="cara-order">
-        <h2>Cara Order</h2>
-        <div class="order-steps">
-            <div class="step-card">
-                <div class="step-number">1</div>
-                <h3>Pilih Varian</h3>
-                <p>Tentukan varian rasa dan ukuran kemasan yang diinginkan</p>
-            </div>
-            <div class="step-card">
-                <div class="step-number">2</div>
-                <h3>Hubungi WhatsApp</h3>
-                <p>Kirim pesan ke nomor WhatsApp kami dengan detail pesanan</p>
-            </div>
-            <div class="step-card">
-                <div class="step-number">3</div>
-                <h3>Konfirmasi & Bayar</h3>
-                <p>Lakukan pembayaran melalui metode yang tersedia</p>
-            </div>
-            <div class="step-card">
-                <div class="step-number">4</div>
-                <h3>Terima Pesanan</h3>
-                <p>Pesanan akan dikirim dan Anda dapat menikmati keripik lezat</p>
-            </div>
-        </div>
-        <div class="payment-methods">
-            <p><strong>Opsi Pembayaran</strong></p>
-            <p>Transfer Bank (BCA, Mandiri, BRI), E-Wallet (GoPay, OVO, Dana), atau COD (untuk area tertentu)</p>
-        </div>
-        <div style="text-align: center; margin-top: 2rem;">
-            <a href="https://wa.me/6281234567890" class="btn">Order via WhatsApp</a>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="kontak" class="section-alt">
-        <h2>Kontak Kami</h2>
-        <div class="contact-container">
-            <div class="contact-info">
-                <div class="contact-item">
-                    <div class="contact-icon">📱</div>
-                    <div>
-                        <h3>WhatsApp</h3>
-                        <p>+62 812-3456-7890</p>
-                        <p>(Fast Response)</p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">📍</div>
-                    <div>
-                        <h3>Alamat Produksi</h3>
-                        <p>Jl. Pisang Raja No. 123, Lumajang, Jawa Timur</p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">🕐</div>
-                    <div>
-                        <h3>Jam Operasional</h3>
-                        <p>Senin - Minggu: 08.00 - 20.00 WIB</p>
-                    </div>
-                </div>
-                <div class="social-icons">
-                    <a href="#" class="social-icon">📷</a>
-                    <a href="#" class="social-icon">🐦</a>
-                    <a href="#" class="social-icon">📘</a>
-                    <a href="#" class="social-icon">🎵</a>
-                </div>
-            </div>
-            <div class="contact-form">
-                <h3 style="color: #6B4423; margin-bottom: 1.5rem;">Kirim Pesan</h3>
-                <form>
-                    <div class="form-group">
-                        <input type="text" placeholder="Nama Lengkap" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="tel" placeholder="Nomor Telepon" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Pesan" required style="resize: none;"></textarea>
-                    </div>
-                    <button type="submit" class="btn" style="width: 100%;">Kirim Pesan</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Banana Melt</h3>
-                <p>Produsen keripik pisang lumer dengan glaze coklat leleh premium. Menggunakan bahan-bahan terbaik untuk memberikan pengalaman rasa yang tak terlupakan.</p>
-            </div>
-            <div class="footer-section">
-                <h3>Menu Cepat</h3>
-                <ul>
+        }
+        </style>
+    </head>
+    <body>
+        <!-- Header -->
+        <header>
+            <nav>
+                <a href="#" class="logo">Banana Melt</a>
+                <button class="mobile-menu-toggle" id="menuToggle">☰</button>
+                <ul class="nav-links" id="navLinks">
+                    <button class="nav-close" id="navClose">×</button>
                     <li><a href="#beranda">Beranda</a></li>
                     <li><a href="#tentang">Tentang Produk</a></li>
                     <li><a href="#varian">Varian Rasa</a></li>
+                    <li><a href="#keunggulan">Keunggulan</a></li>
+                    <li><a href="#testimoni">Testimoni</a></li>
                     <li><a href="#cara-order">Cara Order</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#blog">Blog</a></li>
                     <li><a href="#kontak">Kontak</a></li>
                 </ul>
-            </div>
-            <div class="footer-section">
-                <h3>Layanan Pelanggan</h3>
-                <ul>
-                    <li><a href="#faq">FAQ</a></li>
-                    <li><a href="#">Kebijakan Privasi</a></li>
-                    <li><a href="#">Syarat & Ketentuan</a></li>
-                    <li><a href="#">Pengembalian</a></li>
-                    <li><a href="#">Bantuan</a></li>
-                </ul>
-            </div>
-            <div class="footer-section newsletter">
-                <h3>Newsletter</h3>
-                <p>Dapatkan info promo dan penawaran spesial dengan berlangganan newsletter kami.</p>
-                <input type="email" placeholder="Email Anda">
-                <button class="btn">Berlangganan</button>
+            </nav>
+        </header>
+        <!-- Hero Section -->
+        <div id="beranda" class="hero">
+            <div class="hero-content">
+                <h1>Banana Melt</h1>
+                <p>Keripik Pisang Lumer dengan Glaze Coklat Leleh yang Meleleh di Mulut</p>
+                <a href="#cara-order" class="btn">Pesan Sekarang</a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2023 Banana Melt. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <script>
+        <!-- About Section -->
+        <section id="tentang">
+            <h2>Tentang Produk Kami</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="banana_melt.png" alt="gambar" width="350px">
+                </div>
+                <div class="about-text">
+                    <h3>Bahan Berkualitas Premium</h3>
+                    <p>Kami menggunakan pisang Raja Nangka asli Lumajang yang terkenal dengan aroma harum dan rasa manis alaminya. Setiap pisang dipilih dengan teliti untuk memastikan kualitas terbaik.</p>
+                    
+                    <h3>Proses Pengirisan Tipis</h3>
+                    <p>Pisang diiris tipis secara manual untuk mempertahankan tekstur renyah yang sempurna. Ketipisan yang konsisten memastikan setiap keripik matang merata dan memiliki kerenyahan optimal.</p>
+                    
+                    <h3>Teknik Glazing Khusus</h3>
+                    <p>Glaze coklat kami dibuat dengan teknik khusus yang memastikan coklat tetap meleleh di mulut namun tidak mudah lumer di suhu ruang. Proses ini menjaga kualitas coklat dan tekstur keripik.</p>
+                    
+                    <h3>Kenapa Teksturnya Lumer?</h3>
+                    <p>Kombinasi antara suhu pengolahan yang tepat dan formulasi glaze yang eksklusif menciptakan sensasi lumer yang unik. Coklat meleleh sempurna di mulut namun tetap stabil pada kemasan.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Product Variants -->
+        <section id="varian" class="section-alt">
+            <h2>Varian Rasa</h2>
+            <div class="variants-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="coklat.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Coklat Leleh</h3>
+                        <p>Varian klasik dengan glaze coklat susu yang kaya rasa. Cocok untuk pecinta coklat sejati dengan cita rasa yang lembut dan manis.</p>
+                        <a href="#">Ukuran: 100g, 250g, 500g</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="greentea.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Green Tea</h3>
+                        <p>Untuk yang menyukai rasa teh hijau yang khas dengan sedikit pahit dan aroma yang menyegarkan. Sensasi unik dalam setiap gigitan.</p>
+                        <a href="#">Ukuran: 100g, 250g, 500g</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="tiramizu.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Tiramisu</h3>
+                        <p>Kombinasi sempurna antara rasa kopi, coklat, dan keju dalam satu kemasan. Rasakan sensasi tiramisu dalam bentuk keripik.</p>
+                        <a href="#">Ukuran: 250g, 500g</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Advantages -->
+        <section id="keunggulan">
+            <h2>Keunggulan Produk</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🌿</div>
+                    <h3>Tanpa Minyak Berlebih</h3>
+                    <p>Proses penggorengan dengan teknik khusus memastikan keripik tidak berminyak dan lebih sehat untuk dikonsumsi.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🍫</div>
+                    <h3>Glaze Stabil</h3>
+                    <p>Glaze coklat kami tidak mudah meleleh pada suhu ruang, menjaga penampilan dan kualitas produk tetap optimal.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🍌</div>
+                    <h3>Pisang Lokal Premium</h3>
+                    <p>Menggunakan pisang Raja Nangka asli Lumajang yang terkenal dengan kualitas dan rasa terbaik.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials -->
+        <section id="testimoni" class="section-alt">
+            <h2>Testimoni Pelanggan</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <h4>Sarah M.</h4>
+                    <p class="customer-name">Pelanggan 1</p>
+                    <p>"Rasanya luar biasa! Tekstur keripik yang renyah dipadukan dengan coklat yang lumer di mulut bikin nagih. Sudah pesan 3 kali dalam sebulan!"</p>
+                    <p class="bukti">Bukti: Repeat Order 5x</p>
+                </div>
+                <div class="testimonial-card">
+                    <h4>Budi K.</h4>
+                    <p class="customer-name">Pelanggan 2</p>
+                    <p>"Awalnya coba-coba pesan, ternyata enak banget. Sekarang jadi cemilan favorit keluarga. Anak-anak suka sekali dengan varian coklat lelehnya."</p>
+                    <p class="bukti">Bukti: Repeat Order 3x</p>
+                </div>
+                <div class="testimonial-card">
+                    <h4>Dewi L.</h4>
+                    <p class="customer-name">Pelanggan 3</p>
+                    <p>"Pengiriman cepat, packaging rapi, dan yang penting rasanya konsisten enak. Sudahrekomendasikan ke teman-teman kantor dan mereka semua suka!"</p>
+                    <p class="bukti">Bukti: Repeat Order 7x</p>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ -->
+        <section id="faq">
+            <h2>Pertanyaan Umum</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Berapa lama masa simpan keripik pisang lumer?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Masa simpan keripik pisang lumer kami adalah 2-3 minggu dalam kemasan tertutup. Pastikan disimpan di tempat sejuk dan kering untuk menjaga kerenyahan optimal.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Bagaimana cara penyimpanan yang tepat?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Simpan di wadah tertutup rapat di tempat sejuk dan kering. Hindari paparan sinar matahari langsung. Setelah dibuka, konsumsi dalam 3-5 hari untuk hasil terbaik.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Apakah bisa dikirim ke luar kota?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya, kami melayani pengiriman ke seluruh Indonesia. Produk akan dikemas dengan sangat hati-hati untuk memastikan tetap renyah dan tidak pecah saat sampai.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Apakah produk ini mengandung pengawet?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tidak, produk kami tidak menggunakan bahan pengawet. Kami menggunakan proses pengolahan khusus dan kemasan yang tepat untuk menjaga kesegaran produk secara alami.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Blog -->
+        <section id="blog" class="section-alt">
+            <h2>Blog & Tips</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="woman.png" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>5 Tips Memilih Keripik Pisang Berkualitas</h3>
+                        <p>Pelajari cara memilih keripik pisang yang renyah, tidak berminyak, dan memiliki cita rasa terbaik.</p>
+                        <a href="#">Baca Selengkapnya →</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="process.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Cerita Panen Pisang Raja Nangka Lumajang</h3>
+                        <p>Ikuti perjalanan pisang Raja Nangka dari kebun di Lumajang hingga menjadi keripik lezat.</p>
+                        <a href="#">Baca Selengkapnya →</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="glaze.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Rahasia di Balik Proses Glazing yang Sempurna</h3>
+                        <p>Temukan teknik khusus yang membuat glaze coklat kami meleleh di mulut namun stabil di kemasan.</p>
+                        <a href="#">Baca Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- How to Order -->
+        <section id="cara-order">
+            <h2>Cara Order</h2>
+            <div class="order-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Pilih Varian</h3>
+                    <p>Tentukan varian rasa dan ukuran kemasan yang diinginkan</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Hubungi WhatsApp</h3>
+                    <p>Kirim pesan ke nomor WhatsApp kami dengan detail pesanan</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Konfirmasi & Bayar</h3>
+                    <p>Lakukan pembayaran melalui metode yang tersedia</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Terima Pesanan</h3>
+                    <p>Pesanan akan dikirim dan Anda dapat menikmati keripik lezat</p>
+                </div>
+            </div>
+            <div class="payment-methods">
+                <p><strong>Opsi Pembayaran</strong></p>
+                <p>Transfer Bank (BCA, Mandiri, BRI), E-Wallet (GoPay, OVO, Dana), atau COD (untuk area tertentu)</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="https://wa.me/6281234567890" class="btn">Order via WhatsApp</a>
+            </div>
+        </section>
+        <!-- Contact -->
+        <section id="kontak" class="section-alt">
+            <h2>Kontak Kami</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon" style="color: black">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                        </div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>+62 878 1068 1938</p>
+                            <p>(Fast Response)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="color: black">
+                            <i class="fa-solid fa-map-pin"></i>
+                        </div>
+                        <div>
+                            <h3>Alamat Produksi</h3>
+                            <p>Desa Krai Kec. Yosowilangun Kab. Lumajang</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="color: black">
+                            <i class="fa-regular fa-alarm-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Jam Operasional</h3>
+                            <p>Senin - Minggu: 08.00 - 20.00 WIB</p>
+                        </div>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@banana_chips6" class="social-icon" target="_blank">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.instagram.com/altama_banana_chips/" class="social-icon" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 style="color: #6B4423; margin-bottom: 1.5rem;">Kirim Pesan</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Nomor Telepon" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan" required style="resize: none;"></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Banana Melt</h3>
+                    <p>Produsen keripik pisang lumer dengan glaze coklat leleh premium. Menggunakan bahan-bahan terbaik untuk memberikan pengalaman rasa yang tak terlupakan.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Menu Cepat</h3>
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#tentang">Tentang Produk</a></li>
+                        <li><a href="#varian">Varian Rasa</a></li>
+                        <li><a href="#cara-order">Cara Order</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Layanan Pelanggan</h3>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Pengembalian</a></li>
+                        <li><a href="#">Bantuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Dapatkan info promo dan penawaran spesial dengan berlangganan newsletter kami.</p>
+                    <input type="email" placeholder="Email Anda">
+                    <button class="btn">Berlangganan</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Banana Melt. All Rights Reserved.</p>
+            </div>
+        </footer>
+        <script>
         const menuToggle = document.getElementById('menuToggle');
         const navLinks = document.getElementById('navLinks');
         const navClose = document.getElementById('navClose');
-
         menuToggle.addEventListener('click', () => {
-            navLinks.classList.add('active');
+        navLinks.classList.add('active');
         });
-
         navClose.addEventListener('click', () => {
-            navLinks.classList.remove('active');
+        navLinks.classList.remove('active');
         });
-
         navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-            });
+        link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
         });
-
+        });
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
+        anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+        target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
         });
-
+        }
+        });
+        });
         // FAQ Toggle
         document.querySelectorAll('.faq-item').forEach(item => {
-            item.querySelector('.faq-question').addEventListener('click', () => {
-                const isActive = item.classList.contains('active');
-                
-                // Close all items
-                document.querySelectorAll('.faq-item').forEach(faq => {
-                    faq.classList.remove('active');
-                });
-                
-                // Open clicked item if it wasn't active
-                if (!isActive) {
-                    item.classList.add('active');
-                }
-            });
+        item.querySelector('.faq-question').addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        
+        // Close all items
+        document.querySelectorAll('.faq-item').forEach(faq => {
+        faq.classList.remove('active');
         });
-
+        
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+        item.classList.add('active');
+        }
+        });
+        });
         // Form submission
         document.querySelector('.contact-form form').addEventListener('submit', (e) => {
-            e.preventDefault();
-            alert('Terima kasih! Pesan Anda telah dikirim. Kami akan segera menghubungi Anda.');
-            e.target.reset();
+        e.preventDefault();
+        alert('Terima kasih! Pesan Anda telah dikirim. Kami akan segera menghubungi Anda.');
+        e.target.reset();
         });
-
         // Newsletter subscription
         document.querySelector('.newsletter button').addEventListener('click', (e) => {
-            e.preventDefault();
-            const email = document.querySelector('.newsletter input').value;
-            if (email) {
-                alert('Terima kasih telah berlangganan newsletter kami!');
-                document.querySelector('.newsletter input').value = '';
-            }
+        e.preventDefault();
+        const email = document.querySelector('.newsletter input').value;
+        if (email) {
+        alert('Terima kasih telah berlangganan newsletter kami!');
+        document.querySelector('.newsletter input').value = '';
+        }
         });
-
         // Add animation on scroll
         const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
         };
-
         const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
+        entries.forEach(entry => {
+        if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        }
+        });
         }, observerOptions);
-
         // Observe all cards
         document.querySelectorAll('.variant-card, .advantage-card, .testimonial-card, .blog-card, .step-card').forEach(card => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(20px)';
-            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-            observer.observe(card);
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(card);
         });
-    </script>
-</body>
+        </script>
+    </body>
 </html>
